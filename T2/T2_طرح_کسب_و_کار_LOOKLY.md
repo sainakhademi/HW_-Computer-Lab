@@ -1,4 +1,7 @@
-sainakhademi\404602689\@lonamah8# T2 — تدوین طرح کسب‌وکار (Business Plan)
+saina khademi
+404602689
+@lonamah8
+# T2 — تدوین طرح کسب‌وکار (Business Plan)
 ## لوکلی (LOOKLY): پلتفرم هوشمند جست‌وجوی تصویری مد و پرو مجازی
 
 ### ۱. خلاصه اجرایی
